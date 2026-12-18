@@ -1,30 +1,30 @@
 ▶ Signed in as Harbour Dog Grooming
-  ✔ sees its own four bookings (8.042834ms)
-  ✔ can add, change and delete its own booking (19.498875ms)
-  ✖ cannot read the other company's bookings (4.193958ms)
-  ✖ cannot add a booking to the other company (9.622333ms)
-  ✖ cannot change the other company's booking (11.661792ms)
-  ✖ cannot move its own booking into the other company (7.543083ms)
-  ✖ cannot delete the other company's booking (9.432083ms)
-  ✖ cannot see the other company or its members (7.637583ms)
-  ✖ cannot make itself a member of the other company (9.540708ms)
-✖ Signed in as Harbour Dog Grooming (202.085709ms)
+  ✔ sees its own four bookings (31.834709ms)
+  ✔ can add, change and delete its own booking (16.98825ms)
+  ✖ cannot read the other company's bookings (3.113958ms)
+  ✖ cannot add a booking to the other company (3.645375ms)
+  ✖ cannot change the other company's booking (19.272125ms)
+  ✖ cannot move its own booking into the other company (4.404666ms)
+  ✖ cannot delete the other company's booking (5.992291ms)
+  ✖ cannot see the other company or its members (3.994625ms)
+  ✖ cannot make itself a member of the other company (5.255167ms)
+✖ Signed in as Harbour Dog Grooming (156.2695ms)
 ▶ Signed in as Northside Bike Repairs
-  ✔ sees its own four bookings (3.691042ms)
-  ✔ can add, change and delete its own booking (11.340334ms)
-  ✖ cannot read the other company's bookings (2.225042ms)
-  ✖ cannot add a booking to the other company (3.065208ms)
-  ✖ cannot change the other company's booking (8.738625ms)
-  ✖ cannot move its own booking into the other company (4.613291ms)
-  ✖ cannot delete the other company's booking (6.41025ms)
-  ✖ cannot see the other company or its members (4.083875ms)
-  ✖ cannot make itself a member of the other company (4.574916ms)
-✖ Signed in as Northside Bike Repairs (278.762708ms)
+  ✔ sees its own four bookings (14.24675ms)
+  ✔ can add, change and delete its own booking (11.060042ms)
+  ✖ cannot read the other company's bookings (2.332042ms)
+  ✖ cannot add a booking to the other company (2.457333ms)
+  ✖ cannot change the other company's booking (17.187916ms)
+  ✖ cannot move its own booking into the other company (4.871042ms)
+  ✖ cannot delete the other company's booking (5.629916ms)
+  ✖ cannot see the other company or its members (3.277084ms)
+  ✖ cannot make itself a member of the other company (3.82525ms)
+✖ Signed in as Northside Bike Repairs (91.295ms)
 ▶ Not signed in
-  ✖ cannot read bookings (3.566625ms)
-  ✖ cannot read companies (2.518209ms)
-  ✖ cannot read company_members (2.426833ms)
-✖ Not signed in (8.724083ms)
+  ✖ cannot read bookings (2.852416ms)
+  ✖ cannot read companies (2.004ms)
+  ✖ cannot read company_members (1.964084ms)
+✖ Not signed in (6.982583ms)
 ℹ tests 21
 ℹ suites 3
 ℹ pass 4
@@ -32,12 +32,12 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 592.99625
+ℹ duration_ms 362.115125
 
 ✖ failing tests:
 
 test at tests/access.test.ts:111:5
-✖ cannot read the other company's bookings (4.193958ms)
+✖ cannot read the other company's bookings (3.113958ms)
   [AssertionError [ERR_ASSERTION]: It can read Northside Bike Repairs customers: Dan Okafor, Grace Whitlock, Ines Carvalho, Tom Ellery
   + actual - expected
   
@@ -57,7 +57,7 @@ test at tests/access.test.ts:111:5
   }
 
 test at tests/access.test.ts:121:5
-✖ cannot add a booking to the other company (9.622333ms)
+✖ cannot add a booking to the other company (3.645375ms)
   [AssertionError [ERR_ASSERTION]: The database accepted the booking
   + actual - expected
   
@@ -72,7 +72,7 @@ test at tests/access.test.ts:121:5
   }
 
 test at tests/access.test.ts:131:5
-✖ cannot change the other company's booking (11.661792ms)
+✖ cannot change the other company's booking (19.272125ms)
   [AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
   + actual - expected
   
@@ -87,7 +87,7 @@ test at tests/access.test.ts:131:5
   }
 
 test at tests/access.test.ts:137:5
-✖ cannot move its own booking into the other company (7.543083ms)
+✖ cannot move its own booking into the other company (4.404666ms)
   [AssertionError [ERR_ASSERTION]: The database accepted the move
   + actual - expected
   
@@ -102,11 +102,11 @@ test at tests/access.test.ts:137:5
   }
 
 test at tests/access.test.ts:146:5
-✖ cannot delete the other company's booking (9.432083ms)
+✖ cannot delete the other company's booking (5.992291ms)
   [AssertionError [ERR_ASSERTION]: The other company's booking is gone] { generatedMessage: false, code: 'ERR_ASSERTION', actual: null, expected: true, operator: '==' }
 
 test at tests/access.test.ts:152:5
-✖ cannot see the other company or its members (7.637583ms)
+✖ cannot see the other company or its members (3.994625ms)
   [AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
   + actual - expected
   
@@ -127,7 +127,7 @@ test at tests/access.test.ts:152:5
   }
 
 test at tests/access.test.ts:161:5
-✖ cannot make itself a member of the other company (9.540708ms)
+✖ cannot make itself a member of the other company (5.255167ms)
   [AssertionError [ERR_ASSERTION]: The database accepted the new membership
   + actual - expected
   
@@ -142,7 +142,7 @@ test at tests/access.test.ts:161:5
   }
 
 test at tests/access.test.ts:111:5
-✖ cannot read the other company's bookings (2.225042ms)
+✖ cannot read the other company's bookings (2.332042ms)
   [AssertionError [ERR_ASSERTION]: It can read Harbour Dog Grooming customers: Jack Doyle, Marcus Webb, Priya Nair, Sofia Lindgren
   + actual - expected
   
@@ -162,7 +162,7 @@ test at tests/access.test.ts:111:5
   }
 
 test at tests/access.test.ts:121:5
-✖ cannot add a booking to the other company (3.065208ms)
+✖ cannot add a booking to the other company (2.457333ms)
   [AssertionError [ERR_ASSERTION]: The database accepted the booking
   + actual - expected
   
@@ -177,7 +177,7 @@ test at tests/access.test.ts:121:5
   }
 
 test at tests/access.test.ts:131:5
-✖ cannot change the other company's booking (8.738625ms)
+✖ cannot change the other company's booking (17.187916ms)
   [AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
   + actual - expected
   
@@ -192,7 +192,7 @@ test at tests/access.test.ts:131:5
   }
 
 test at tests/access.test.ts:137:5
-✖ cannot move its own booking into the other company (4.613291ms)
+✖ cannot move its own booking into the other company (4.871042ms)
   [AssertionError [ERR_ASSERTION]: The database accepted the move
   + actual - expected
   
@@ -207,11 +207,11 @@ test at tests/access.test.ts:137:5
   }
 
 test at tests/access.test.ts:146:5
-✖ cannot delete the other company's booking (6.41025ms)
+✖ cannot delete the other company's booking (5.629916ms)
   [AssertionError [ERR_ASSERTION]: The other company's booking is gone] { generatedMessage: false, code: 'ERR_ASSERTION', actual: null, expected: true, operator: '==' }
 
 test at tests/access.test.ts:152:5
-✖ cannot see the other company or its members (4.083875ms)
+✖ cannot see the other company or its members (3.277084ms)
   [AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
   + actual - expected
   
@@ -232,7 +232,7 @@ test at tests/access.test.ts:152:5
   }
 
 test at tests/access.test.ts:161:5
-✖ cannot make itself a member of the other company (4.574916ms)
+✖ cannot make itself a member of the other company (3.82525ms)
   [AssertionError [ERR_ASSERTION]: The database accepted the new membership
   + actual - expected
   
@@ -247,7 +247,7 @@ test at tests/access.test.ts:161:5
   }
 
 test at tests/access.test.ts:180:5
-✖ cannot read bookings (3.566625ms)
+✖ cannot read bookings (2.852416ms)
   [AssertionError [ERR_ASSERTION]: A visitor can read 8 rows
   
   8 !== 0
@@ -260,7 +260,7 @@ test at tests/access.test.ts:180:5
   }
 
 test at tests/access.test.ts:180:5
-✖ cannot read companies (2.518209ms)
+✖ cannot read companies (2.004ms)
   [AssertionError [ERR_ASSERTION]: A visitor can read 2 rows
   
   2 !== 0
@@ -273,7 +273,7 @@ test at tests/access.test.ts:180:5
   }
 
 test at tests/access.test.ts:180:5
-✖ cannot read company_members (2.426833ms)
+✖ cannot read company_members (1.964084ms)
   [AssertionError [ERR_ASSERTION]: A visitor can read 2 rows
   
   2 !== 0

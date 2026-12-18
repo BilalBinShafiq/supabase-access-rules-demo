@@ -46,7 +46,7 @@ The browser gets only the public key. The secret key is never written to the app
 
 ### Is it still fast?
 
-I checked this with 200,008 bookings on my own computer. Listing one company's bookings took well under a millisecond with the index, and about 8 milliseconds without it, because Postgres then reads the whole table. The gap grows with the table. See the [output](docs/speed-check.txt) and the [script](docs/speed-check.sql).
+I checked this with 200,008 bookings on my own computer. Listing one company's bookings took well under a millisecond with the index, and about 9 milliseconds without it, because Postgres then reads the whole table. The gap grows with the table. See the [output](docs/speed-check.txt) and the [script](docs/speed-check.sql).
 
 How the rule is written matters too. My first version was just as safe, but Postgres skipped the index. The comment above the rules in migration 2 explains the difference.
 

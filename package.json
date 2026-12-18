@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "supabase": "^2.75.0",
+    "supabase": "2.122.1",
     "typescript": "^7.1.2",
     "vite": "^8.4.4"
   }
