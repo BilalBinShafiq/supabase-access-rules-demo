@@ -24,6 +24,7 @@ The one place for "what is done, what is left".
 
 ## Publishing
 - The owner decided on 2026-12-19 to make this repository public and to add the demo to their portfolio.
+- Both are done: the repository is public and the demo is the first portfolio item.
 
 ## State
 All steps done and checked from a clean copy on 2026-12-19 04:38 PKT: 17 of 21 checks fail before the fix, 21 of 21 pass after it. The local stack is stopped.
