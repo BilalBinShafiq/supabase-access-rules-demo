@@ -1,0 +1,26 @@
+{
+  "name": "supabase-access-rules-demo",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "db:start": "supabase start && node scripts/write-env.ts",
+    "db:before": "supabase db reset --version 20261219000001",
+    "db:after": "supabase migration up",
+    "db:stop": "supabase stop --no-backup",
+    "test:access": "node --test --test-reporter=spec tests/access.test.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "supabase": "^2.75.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
