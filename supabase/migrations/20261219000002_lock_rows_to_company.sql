@@ -18,7 +18,10 @@ grant select on public.companies, public.company_members to authenticated;
 grant select, insert, update, delete on public.bookings to authenticated;
 
 -- 4. The rules. `(select auth.uid())` is worked out once per query
---    instead of once per row, which keeps large tables fast.
+--    instead of once per row. `= any (array(...))` does the same for the
+--    list of companies, and lets Postgres use the index from step 5.
+--    Written as `in (select ...)`, the rule is just as safe, but Postgres
+--    reads the whole table and skips the index.
 create policy "Members read their own membership"
   on public.company_members for select
   to authenticated
@@ -28,30 +31,30 @@ create policy "Members read their own company"
   on public.companies for select
   to authenticated
   using (
-    id in (
+    id = any (array(
       select company_id from public.company_members
       where user_id = (select auth.uid())
-    )
+    ))
   );
 
 create policy "Members read their company's bookings"
   on public.bookings for select
   to authenticated
   using (
-    company_id in (
+    company_id = any (array(
       select company_id from public.company_members
       where user_id = (select auth.uid())
-    )
+    ))
   );
 
 create policy "Members add bookings to their company"
   on public.bookings for insert
   to authenticated
   with check (
-    company_id in (
+    company_id = any (array(
       select company_id from public.company_members
       where user_id = (select auth.uid())
-    )
+    ))
   );
 
 -- `using` picks the rows a member may change. `with check` stops them
@@ -60,26 +63,26 @@ create policy "Members change their company's bookings"
   on public.bookings for update
   to authenticated
   using (
-    company_id in (
+    company_id = any (array(
       select company_id from public.company_members
       where user_id = (select auth.uid())
-    )
+    ))
   )
   with check (
-    company_id in (
+    company_id = any (array(
       select company_id from public.company_members
       where user_id = (select auth.uid())
-    )
+    ))
   );
 
 create policy "Members delete their company's bookings"
   on public.bookings for delete
   to authenticated
   using (
-    company_id in (
+    company_id = any (array(
       select company_id from public.company_members
       where user_id = (select auth.uid())
-    )
+    ))
   );
 
 -- 5. Every booking query now filters by company, so it needs this index.

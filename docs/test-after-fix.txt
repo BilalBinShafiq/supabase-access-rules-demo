@@ -1,30 +1,30 @@
 ▶ Signed in as Harbour Dog Grooming
-  ✔ sees its own four bookings (7.063417ms)
-  ✔ can add, change and delete its own booking (17.793458ms)
-  ✔ cannot read the other company's bookings (3.327583ms)
-  ✔ cannot add a booking to the other company (3.52925ms)
-  ✔ cannot change the other company's booking (9.816333ms)
-  ✔ cannot move its own booking into the other company (5.313208ms)
-  ✔ cannot delete the other company's booking (7.806916ms)
-  ✔ cannot see the other company or its members (5.035875ms)
-  ✔ cannot make itself a member of the other company (2.897958ms)
-✔ Signed in as Harbour Dog Grooming (172.399583ms)
+  ✔ sees its own four bookings (6.898292ms)
+  ✔ can add, change and delete its own booking (16.797959ms)
+  ✔ cannot read the other company's bookings (2.986958ms)
+  ✔ cannot add a booking to the other company (3.329917ms)
+  ✔ cannot change the other company's booking (9.821542ms)
+  ✔ cannot move its own booking into the other company (5.9775ms)
+  ✔ cannot delete the other company's booking (7.330791ms)
+  ✔ cannot see the other company or its members (4.936166ms)
+  ✔ cannot make itself a member of the other company (2.548334ms)
+✔ Signed in as Harbour Dog Grooming (163.863875ms)
 ▶ Signed in as Northside Bike Repairs
-  ✔ sees its own four bookings (4.51525ms)
-  ✔ can add, change and delete its own booking (11.882542ms)
-  ✔ cannot read the other company's bookings (2.190166ms)
-  ✔ cannot add a booking to the other company (2.49225ms)
-  ✔ cannot change the other company's booking (7.707458ms)
-  ✔ cannot move its own booking into the other company (5.221458ms)
-  ✔ cannot delete the other company's booking (6.175083ms)
-  ✔ cannot see the other company or its members (4.223792ms)
-  ✔ cannot make itself a member of the other company (2.329292ms)
-✔ Signed in as Northside Bike Repairs (120.089875ms)
+  ✔ sees its own four bookings (4.22375ms)
+  ✔ can add, change and delete its own booking (12.136167ms)
+  ✔ cannot read the other company's bookings (2.466583ms)
+  ✔ cannot add a booking to the other company (2.172041ms)
+  ✔ cannot change the other company's booking (7.856916ms)
+  ✔ cannot move its own booking into the other company (4.853583ms)
+  ✔ cannot delete the other company's booking (6.479875ms)
+  ✔ cannot see the other company or its members (4.780959ms)
+  ✔ cannot make itself a member of the other company (2.152708ms)
+✔ Signed in as Northside Bike Repairs (121.141167ms)
 ▶ Not signed in
-  ✔ cannot read bookings (2.73025ms)
-  ✔ cannot read companies (4.4535ms)
-  ✔ cannot read company_members (3.387042ms)
-✔ Not signed in (10.726292ms)
+  ✔ cannot read bookings (2.667084ms)
+  ✔ cannot read companies (2.873875ms)
+  ✔ cannot read company_members (3.109375ms)
+✔ Not signed in (8.788666ms)
 ℹ tests 21
 ℹ suites 3
 ℹ pass 21
@@ -32,4 +32,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 412.418792
+ℹ duration_ms 392.651791
