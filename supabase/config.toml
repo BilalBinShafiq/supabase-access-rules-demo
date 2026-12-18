@@ -21,9 +21,7 @@ sql_paths = ["./seed.sql"]
 [auth]
 enabled = true
 site_url = "http://localhost:47300"
-enable_signup = false
-
-[auth.email]
+# Nobody can create new accounts. The two demo users can still sign in.
 enable_signup = false
 
 # Not needed for this demo.

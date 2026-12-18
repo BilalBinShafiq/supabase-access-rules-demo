@@ -1,0 +1,286 @@
+▶ Signed in as Harbour Dog Grooming
+  ✔ sees its own four bookings (17.701292ms)
+  ✔ can add, change and delete its own booking (20.071667ms)
+  ✖ cannot read the other company's bookings (4.601833ms)
+  ✖ cannot add a booking to the other company (5.010667ms)
+  ✖ cannot change the other company's booking (11.526458ms)
+  ✖ cannot move its own booking into the other company (8.376084ms)
+  ✖ cannot delete the other company's booking (10.402625ms)
+  ✖ cannot see the other company or its members (7.15325ms)
+  ✖ cannot make itself a member of the other company (8.192416ms)
+✖ Signed in as Harbour Dog Grooming (215.658541ms)
+▶ Signed in as Northside Bike Repairs
+  ✔ sees its own four bookings (4.793209ms)
+  ✔ can add, change and delete its own booking (15.027459ms)
+  ✖ cannot read the other company's bookings (2.819542ms)
+  ✖ cannot add a booking to the other company (3.471417ms)
+  ✖ cannot change the other company's booking (11.202ms)
+  ✖ cannot move its own booking into the other company (6.229959ms)
+  ✖ cannot delete the other company's booking (8.556458ms)
+  ✖ cannot see the other company or its members (5.478584ms)
+  ✖ cannot make itself a member of the other company (6.213958ms)
+✖ Signed in as Northside Bike Repairs (155.768292ms)
+▶ Not signed in
+  ✖ cannot read bookings (4.671334ms)
+  ✖ cannot read companies (2.813959ms)
+  ✖ cannot read company_members (2.562083ms)
+✖ Not signed in (10.266583ms)
+ℹ tests 21
+ℹ suites 3
+ℹ pass 4
+ℹ fail 17
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 520.672667
+
+✖ failing tests:
+
+test at tests/access.test.ts:111:5
+✖ cannot read the other company's bookings (4.601833ms)
+  [AssertionError [ERR_ASSERTION]: It can read Northside Bike Repairs customers: Dan Okafor, Grace Whitlock, Ines Carvalho, Tom Ellery
+  + actual - expected
+  
+  + [
+  +   'Dan Okafor',
+  +   'Grace Whitlock',
+  +   'Ines Carvalho',
+  +   'Tom Ellery'
+  + ]
+  - []
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Dan Okafor', 'Grace Whitlock', 'Ines Carvalho', 'Tom Ellery' ],
+    expected: [],
+    operator: 'deepStrictEqual'
+  }
+
+test at tests/access.test.ts:121:5
+✖ cannot add a booking to the other company (5.010667ms)
+  [AssertionError [ERR_ASSERTION]: The database accepted the booking
+  + actual - expected
+  
+  + undefined
+  - '42501'
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: '42501',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:131:5
+✖ cannot change the other company's booking (11.526458ms)
+  [AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Changed by another company'
+  - 'Test customer'
+  ] {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Changed by another company',
+    expected: 'Test customer',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:137:5
+✖ cannot move its own booking into the other company (8.376084ms)
+  [AssertionError [ERR_ASSERTION]: The database accepted the move
+  + actual - expected
+  
+  + undefined
+  - '42501'
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: '42501',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:146:5
+✖ cannot delete the other company's booking (10.402625ms)
+  [AssertionError [ERR_ASSERTION]: The other company's booking is gone] { generatedMessage: false, code: 'ERR_ASSERTION', actual: null, expected: true, operator: '==' }
+
+test at tests/access.test.ts:152:5
+✖ cannot see the other company or its members (7.15325ms)
+  [AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+        id: 'a0000000-0000-4000-8000-00000000000a'
+      },
+  +   {
+  +     id: 'b0000000-0000-4000-8000-00000000000b'
+  +   }
+    ]
+  ] {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { id: 'a0000000-0000-4000-8000-00000000000a' }, { id: 'b0000000-0000-4000-8000-00000000000b' } ],
+    expected: [ { id: 'a0000000-0000-4000-8000-00000000000a' } ],
+    operator: 'deepStrictEqual'
+  }
+
+test at tests/access.test.ts:161:5
+✖ cannot make itself a member of the other company (8.192416ms)
+  [AssertionError [ERR_ASSERTION]: The database accepted the new membership
+  + actual - expected
+  
+  + undefined
+  - '42501'
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: '42501',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:111:5
+✖ cannot read the other company's bookings (2.819542ms)
+  [AssertionError [ERR_ASSERTION]: It can read Harbour Dog Grooming customers: Jack Doyle, Marcus Webb, Priya Nair, Sofia Lindgren
+  + actual - expected
+  
+  + [
+  +   'Jack Doyle',
+  +   'Marcus Webb',
+  +   'Priya Nair',
+  +   'Sofia Lindgren'
+  + ]
+  - []
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Jack Doyle', 'Marcus Webb', 'Priya Nair', 'Sofia Lindgren' ],
+    expected: [],
+    operator: 'deepStrictEqual'
+  }
+
+test at tests/access.test.ts:121:5
+✖ cannot add a booking to the other company (3.471417ms)
+  [AssertionError [ERR_ASSERTION]: The database accepted the booking
+  + actual - expected
+  
+  + undefined
+  - '42501'
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: '42501',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:131:5
+✖ cannot change the other company's booking (11.202ms)
+  [AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Changed by another company'
+  - 'Test customer'
+  ] {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Changed by another company',
+    expected: 'Test customer',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:137:5
+✖ cannot move its own booking into the other company (6.229959ms)
+  [AssertionError [ERR_ASSERTION]: The database accepted the move
+  + actual - expected
+  
+  + undefined
+  - '42501'
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: '42501',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:146:5
+✖ cannot delete the other company's booking (8.556458ms)
+  [AssertionError [ERR_ASSERTION]: The other company's booking is gone] { generatedMessage: false, code: 'ERR_ASSERTION', actual: null, expected: true, operator: '==' }
+
+test at tests/access.test.ts:152:5
+✖ cannot see the other company or its members (5.478584ms)
+  [AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  +     id: 'a0000000-0000-4000-8000-00000000000a'
+  +   },
+  +   {
+        id: 'b0000000-0000-4000-8000-00000000000b'
+      }
+    ]
+  ] {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { id: 'a0000000-0000-4000-8000-00000000000a' }, { id: 'b0000000-0000-4000-8000-00000000000b' } ],
+    expected: [ { id: 'b0000000-0000-4000-8000-00000000000b' } ],
+    operator: 'deepStrictEqual'
+  }
+
+test at tests/access.test.ts:161:5
+✖ cannot make itself a member of the other company (6.213958ms)
+  [AssertionError [ERR_ASSERTION]: The database accepted the new membership
+  + actual - expected
+  
+  + undefined
+  - '42501'
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: '42501',
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:180:5
+✖ cannot read bookings (4.671334ms)
+  [AssertionError [ERR_ASSERTION]: A visitor can read 8 rows
+  
+  8 !== 0
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 0,
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:180:5
+✖ cannot read companies (2.813959ms)
+  [AssertionError [ERR_ASSERTION]: A visitor can read 2 rows
+  
+  2 !== 0
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: 0,
+    operator: 'strictEqual'
+  }
+
+test at tests/access.test.ts:180:5
+✖ cannot read company_members (2.562083ms)
+  [AssertionError [ERR_ASSERTION]: A visitor can read 2 rows
+  
+  2 !== 0
+  ] {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: 0,
+    operator: 'strictEqual'
+  }
