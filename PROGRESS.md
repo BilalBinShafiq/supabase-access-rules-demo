@@ -22,8 +22,8 @@ The one place for "what is done, what is left".
 - The first recorded test runs failed for the wrong reason (`[auth.email] enable_signup = false` turns email sign-in off completely). Fixed, and the test now also checks that each company can use its own bookings, so a broken sign-in cannot pass as "locked down".
 - The Supabase command-line tool is pinned to 2.122.1. Versions before 2.99 bring in an old `tar` package that `npm audit` reports as critical.
 
-## Left for the owner
-- Making this repository public and adding it to a portfolio are the owner's decisions.
+## Publishing
+- The owner decided on 2026-12-19 to make this repository public and to add the demo to their portfolio.
 
 ## State
 All steps done and checked from a clean copy on 2026-12-19 04:38 PKT: 17 of 21 checks fail before the fix, 21 of 21 pass after it. The local stack is stopped.

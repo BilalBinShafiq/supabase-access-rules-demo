@@ -1,7 +1,5 @@
 # Upwork portfolio entry
 
-Draft. Publishing it, and making this repository public, are the owner's decisions.
-
 ## Title
 
 Supabase RLS fix: stop one company reading another company's data
